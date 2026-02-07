@@ -1,0 +1,10 @@
+
+ mv /home/prcbadmin/OpenJDK17U-jdk_x64_linux_hotspot_17.0.17_10.tar.gz  /root/rpm_pkg/
+ mv /home/prcbadmin/setUpgradeJava.sh /root/
+
+./setUpgradeJava.sh --apply
+
+echo $JAVA_HOME
+source /etc/profile.d/java_home.sh
+echo $JAVA_HOME
+java --version
